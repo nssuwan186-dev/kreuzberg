@@ -17,7 +17,7 @@
 		"@vitest/runner": "~4.1.0",
 		"@vitest/snapshot": "~4.1.0",
 		"@vitest/ui": "~4.1.0",
-		"vitest": "~4.1.0"
+		"vitest": "~4.1.8"
 	},
 	"version": "4.5.2"
 }
